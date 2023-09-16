@@ -27,6 +27,7 @@
 - Jansen-Shannon divergence 잰슨-섀넌 다이버전스
 
 
+
 ***
 ## 한국어로 번역해서 사용할 단어
 
@@ -41,10 +42,20 @@
 - recitification 수정
 - representation 표현
 - configuration 설정, 구성값
+- converge 수렴하다 (수학)
 
 ***
 # 논의가 필요한 단어
 
 pooling : 풀링 
-
+- Earth Mover distance Earth Mover 거리 (딥러닝용어사전 행)
+- Marginal Probability 주변확률
+- parameterized 파라미터로 표현된
+- Kantorovich-Rubinstein duality Kantorovich-Rubinstein 쌍대성 (수학)
+- 1-Lipschitz 1-립시츠
+- clip (weights) - 가중치를 잘라내다? 
+- clip loss - 손실을 잘라내다..?
+- Discriminator 판별자 (용어사전행)
+- Generator 생성자 (용어사전 )
+- logging 로깅 (딥러닝 용어사전행)
 
