@@ -58,4 +58,5 @@ pooling : 풀링
 - Discriminator 판별자 (용어사전행)
 - Generator 생성자 (용어사전 )
 - logging 로깅 (딥러닝 용어사전행)
+- global_step - 글로벌 스텝 (텐서플로우)
 
