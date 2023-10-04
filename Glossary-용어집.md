@@ -60,4 +60,5 @@ pooling : 풀링
 - logging 로깅 (딥러닝 용어사전행)
 - global_step - 글로벌 스텝 (텐서플로우)
 - categorical distribution 범주형 분포(수학)
+- positional encoding
 
