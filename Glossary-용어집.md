@@ -25,6 +25,7 @@
 - step 스텝
 - device 디바이스
 - Jansen-Shannon divergence 잰슨-섀넌 다이버전스
+- logit 로짓
 
 
 
