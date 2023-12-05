@@ -62,4 +62,5 @@ pooling : 풀링
 - global_step - 글로벌 스텝 (텐서플로우)
 - categorical distribution 범주형 분포(수학)
 - positional encoding
+- deterministic sampling process 결정론적 표본 추출 과정
 
