@@ -64,3 +64,5 @@ pooling : 풀링
 - positional encoding
 - deterministic sampling process 결정론적 표본 추출 과정
 - scale 척도(scale)
+- temperature : https://medium.com/@lazyprogrammerofficial/what-is-temperature-in-nlp-llms-aa2a7212e687
+
