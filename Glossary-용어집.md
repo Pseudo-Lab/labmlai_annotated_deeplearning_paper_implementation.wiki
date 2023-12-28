@@ -66,3 +66,5 @@ pooling : 풀링
 - scale 척도(scale)
 - temperature : https://medium.com/@lazyprogrammerofficial/what-is-temperature-in-nlp-llms-aa2a7212e687
 
+- singleton 싱글톤 패턴, 캐시에서 하나의 인스턴스로 할당하는 것
+
