@@ -1,12 +1,18 @@
 ### 번역할 때 이 단어들을 사용하도록 해요 
 
+***
+번역하지 않고 바로 사용할 단어
+ - Tiny Shakespeare 
+
+
 
 ***
 ## 한글(영어) 이후 한글로 사용할 단어
 -transformer 트랜스포머(transformer)
 -batch 배치(batch)
 - L2-norm L2 노름(L2-norm)
-
+- binning : 구간화(binning)
+주어진 구간에 따라 스칼라 값들을 구분하여 하나의 범주로 분류하는 것입니다.
 
 
 ***
@@ -16,6 +22,7 @@
 - gradient : 그래디언트
 - parameter 파라미터
 - optimizer 옵티마이저
+- Adam optimizer : Adam 옵티마이저
 - unscale 언스케일
 - half floating precision 반 정밀도
 - token 토큰
@@ -26,6 +33,7 @@
 - device 디바이스
 - Jansen-Shannon divergence 잰슨-섀넌 다이버전스
 - logit 로짓
+- epoch : 에폭
 
 
 
@@ -39,11 +47,16 @@
 - loss landscape 손실 공간
 - warm-up 준비
 - shape 크기
-- training 훈련
+- training (n) 훈련
+- train (v) 학습하다
 - recitification 수정
 - representation 표현
 - configuration 설정, 구성값
 - converge 수렴하다 (수학)
+- feed-forward network : 순방향 신경망
+- activation : 활성화
+- auto-regressive mask 자기 회귀 마스크
+- context : 문맥, 
 
 ***
 # 논의가 필요한 단어
