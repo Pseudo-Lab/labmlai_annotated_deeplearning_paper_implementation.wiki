@@ -34,7 +34,8 @@
 - Jansen-Shannon divergence 잰슨-섀넌 다이버전스
 - logit 로짓
 - epoch : 에폭
-
+- parity : 패리티(parity), 패리티(홀짝성)
+- adaptive computation 어댑티브 연산
 
 
 ***
@@ -57,6 +58,7 @@
 - activation : 활성화
 - auto-regressive mask 자기 회귀 마스크
 - context : 문맥, 
+- adaptive computation 적응형 연산
 
 ***
 # 논의가 필요한 단어
