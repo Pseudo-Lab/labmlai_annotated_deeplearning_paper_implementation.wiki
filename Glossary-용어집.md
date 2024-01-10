@@ -39,6 +39,7 @@
 - one-hot encoding : 원-핫 인코딩
 - stride : 스트라이드
 - metric : 메트릭
+- forward : 포워드
 
 
 ***
