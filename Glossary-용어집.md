@@ -36,6 +36,9 @@
 - epoch : 에폭
 - parity : 패리티(parity), 패리티(홀짝성)
 - adaptive computation 어댑티브 연산
+- one-hot encoding : 원-핫 인코딩
+- stride : 스트라이드
+- metric : 메트릭
 
 
 ***
@@ -59,6 +62,8 @@
 - auto-regressive mask 자기 회귀 마스크
 - context : 문맥, 
 - adaptive computation 적응형 연산
+- depth-wise : 채널별 
+- point-wise : 점별
 
 ***
 # 논의가 필요한 단어
