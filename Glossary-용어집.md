@@ -67,6 +67,7 @@
 - depth-wise : 채널별 
 - point-wise : 점별
 - skip-connection : 잔차 연결
+- latent diffusion : 잠재 디퓨전
 
 ***
 # 논의가 필요한 단어
