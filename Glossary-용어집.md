@@ -13,6 +13,7 @@
 - L2-norm L2 노름(L2-norm)
 - binning : 구간화(binning)
 주어진 구간에 따라 스칼라 값들을 구분하여 하나의 범주로 분류하는 것입니다.
+- function signature :함수 시그니처(function signature)
 
 
 ***
@@ -65,9 +66,12 @@
 - adaptive computation 적응형 연산
 - depth-wise : 채널별 
 - point-wise : 점별
+- skip-connection : 잔차 연결
 
 ***
 # 논의가 필요한 단어
+
+- spatial transformer: 찌그러트리거나 회전시키는 등의 노이즈가 첨가된 이미지를 통해 적절히 추론하여 적절한 아웃풋을 도출해내는 모듈
 
 pooling : 풀링 
 - Earth Mover distance Earth Mover 거리 (딥러닝용어사전 행)
