@@ -3,6 +3,7 @@
 ***
 번역하지 않고 바로 사용할 단어
  - Tiny Shakespeare 
+ - cuda
 
 
 
@@ -14,6 +15,7 @@
 - binning : 구간화(binning)
 주어진 구간에 따라 스칼라 값들을 구분하여 하나의 범주로 분류하는 것입니다.
 - function signature :함수 시그니처(function signature)
+- shard : 샤드(shard) (샤딩을 통해 나눠진 구간)
 
 
 ***
@@ -41,6 +43,10 @@
 - stride : 스트라이드
 - metric : 메트릭
 - forward : 포워드
+- sharding: 샤딩
+- broadcasting : 브로드캐스팅
+- autograd : 오토그래드
+
 
 
 ***
@@ -68,6 +74,12 @@
 - point-wise : 점별
 - skip-connection : 잔차 연결
 - latent diffusion : 잠재 디퓨전
+- variational : 변분
+- Gaussian mixture : 가우시안 혼합
+- memory footprint : 메모리 공간
+- concatenate : 연결하다
+- fetch : 1. [동사] (데이터베이스에서 데이터를) 가져오다, 검색하다 2. [명사] 데이터 추출
+
 
 ***
 # 논의가 필요한 단어
