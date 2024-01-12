@@ -4,6 +4,8 @@
 번역하지 않고 바로 사용할 단어
  - Tiny Shakespeare 
  - cuda
+- double q learning 
+- q learning
 
 
 
@@ -46,7 +48,8 @@
 - sharding: 샤딩
 - broadcasting : 브로드캐스팅
 - autograd : 오토그래드
-
+- Huber loss : 후버 손실
+- multi-head attention : 멀티 헤드 어텐션
 
 
 ***
@@ -79,6 +82,8 @@
 - memory footprint : 메모리 공간
 - concatenate : 연결하다
 - fetch : 1. [동사] (데이터베이스에서 데이터를) 가져오다, 검색하다 2. [명사] 데이터 추출
+- discount rate : 감쇄율 (강화학습)
+- discounted-future state distribution : 감쇄된 미래 상태분포
 
 
 ***
