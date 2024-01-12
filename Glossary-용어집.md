@@ -50,6 +50,9 @@
 - autograd : 오토그래드
 - Huber loss : 후버 손실
 - multi-head attention : 멀티 헤드 어텐션
+- dropout : 드롭아웃
+- feed-forward : 피드포워드
+- greedy : 그리디, (탐욕)
 
 
 ***
@@ -84,7 +87,8 @@
 - fetch : 1. [동사] (데이터베이스에서 데이터를) 가져오다, 검색하다 2. [명사] 데이터 추출
 - discount rate : 감쇄율 (강화학습)
 - discounted-future state distribution : 감쇄된 미래 상태분포
-
+- config : [명사] 설정값, [동사] 설정하다
+- 
 
 ***
 # 논의가 필요한 단어
