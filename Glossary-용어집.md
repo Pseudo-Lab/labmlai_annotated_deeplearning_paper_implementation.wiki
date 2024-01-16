@@ -18,7 +18,10 @@
 주어진 구간에 따라 스칼라 값들을 구분하여 하나의 범주로 분류하는 것입니다.
 - function signature :함수 시그니처(function signature)
 - shard : 샤드(shard) (샤딩을 통해 나눠진 구간)
-
+- belief mass : 믿음 질량(belief mass)
+- plausibility : 가능성
+- dirichlet strength : 디리클레(dirichlet) 강도
+- bayes risk : 베이즈 위험(bayes risk)
 
 ***
 ## 발음으로 표현할 단어
@@ -53,6 +56,8 @@
 - dropout : 드롭아웃
 - feed-forward : 피드포워드
 - greedy : 그리디, (탐욕)
+- uncertainty : 불확실성
+
 
 
 ***
@@ -88,7 +93,8 @@
 - discount rate : 감쇄율 (강화학습)
 - discounted-future state distribution : 감쇄된 미래 상태분포
 - config : [명사] 설정값, [동사] 설정하다
-- 
+- evidential deep learning : 증거 딥러닝
+
 
 ***
 # 논의가 필요한 단어
