@@ -6,7 +6,7 @@
  - cuda
 - double q learning 
 - q learning
-
+- Gauss-Newton-Bartlett (GNB) 
 
 
 ***
